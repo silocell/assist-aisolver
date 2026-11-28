@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Study Helper for Microsoft Edge</title>
+  <link rel="canonical" href="https://projects.chausima.com/solver/privacy.html" />
+  <style>
+    :root {
+      --bg: #090a0f;
+      --card: #11141e;
+      --border: #202536;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    a { color: #a5b4fc; }
+    h1 { font-size: 30px; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 28px; }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 18px; }
+    h2 { font-size: 18px; margin-top: 0; color: #fff; }
+    p, li { color: #d1d5db; font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="./index.html">&larr; Back to Study Helper</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: November 28, 2026 &middot; Product: Study Helper — Side Dashboard (Microsoft Edge Extension)</p>
+
+    <div class="box">
+      <h2>1. Overview &amp; Data Minimisation</h2>
+      <p>
+        <strong>Study Helper — Side Dashboard</strong> is a browser extension for Microsoft Edge designed to help students format mathematical equations, track reading passages, and review study questions. We do not operate any backend collection servers, do not run analytics or advertising trackers, and do not sell or rent user data.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>2. Data Processed by the Extension</h2>
+      <ul>
+        <li><strong>User-Provided API Keys:</strong> API keys you enter for Google Gemini, Groq, OpenRouter, or Mistral AI are stored strictly on your device using Microsoft Edge's local extension storage (<code>chrome.storage.local</code>).</li>
+        <li><strong>Saved Passages &amp; Bookwork Codes:</strong> Reading passages, reading timer metadata, and bookwork codes you choose to save remain locally inside your Microsoft Edge profile until you clear them.</li>
+        <li><strong>On-Demand Page Text &amp; Tab Screenshots:</strong> Only when you explicitly click an action button (such as <em>Scan page for question</em>, <em>Auto-fill / Solve</em>, <em>Capture Screen &amp; Solve</em>, or <em>Screenshot &rarr; Exact Question Copy</em>) does the extension capture the visible tab or readable text of the active page to answer your request.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>3. Third-Party AI Services</h2>
+      <p>
+        When you trigger an AI solve or transcription request, the extension transmits the captured question text or screenshot directly from your Microsoft Edge browser over HTTPS (TLS 1.2+) to the specific AI provider you selected and configured in Settings:
+      </p>
+      <ul>
+        <li>Google Gemini API (<code>generativelanguage.googleapis.com</code>)</li>
+        <li>Groq API (<code>api.groq.com</code>)</li>
+        <li>OpenRouter API (<code>openrouter.ai</code>)</li>
+        <li>Mistral AI API (<code>api.mistral.ai</code>)</li>
+      </ul>
+      <p>
+        No data is sent to any developer-controlled server. Your requests are governed by the terms and privacy policy of the AI provider whose API key you supply.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>4. Security &amp; User Controls</h2>
+      <ul>
+        <li><strong>Transport Security:</strong> All network requests to AI providers use encrypted HTTPS connections.</li>
+        <li><strong>Local Deletion:</strong> You can view, edit, export, or permanently delete all saved passages, bookwork entries, and API keys at any time using the <em>Clear</em> buttons inside the extension or by removing the extension from Microsoft Edge.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>5. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or how Study Helper handles data in Microsoft Edge, contact us at <a href="mailto:shiv@chausima.com">shiv@chausima.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

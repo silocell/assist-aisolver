@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Helper — Side Dashboard for Microsoft Edge</title>
+  <link rel="canonical" href="https://projects.chausima.com/solver/" />
+  <style>
+    :root {
+      --bg: #090a0f;
+      --card: #11141e;
+      --border: #202536;
+      --accent: #6c5ce7;
+      --accent-hover: #5b4bc4;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 48px; }
+    .brand { font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 10px; }
+    .badge { background: rgba(108, 92, 231, 0.2); color: #a5b4fc; border: 1px solid rgba(108, 92, 231, 0.45); padding: 3px 10px; border-radius: 999px; font-size: 12px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+    nav a:hover { color: #fff; }
+    .hero { text-align: center; padding: 28px 16px 44px; }
+    h1 { font-size: 38px; line-height: 1.2; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 640px; margin: 0 auto 28px; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 9px; font-weight: 600; font-size: 14px; text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: #fff; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .section { margin-top: 44px; }
+    .section h2 { font-size: 22px; margin-bottom: 12px; }
+    ol { color: var(--muted); padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: #161a28; padding: 2px 6px; border-radius: 5px; color: #c7d2fe; font-size: 13px; }
+    footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 13px; }
+    footer a { color: #a5b4fc; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand">
+        <span>Study Helper</span>
+        <span class="badge">Microsoft Edge Add-on</span>
+      </div>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#setup">Setup</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Your Side Dashboard for Maths, Reading &amp; Revision</h1>
+      <p class="lead">
+        A lightweight, privacy-first side panel for Microsoft Edge featuring step-by-step LaTeX maths explanations, reading passage memory, quiz helpers for Educake and Seneca, and local bookwork tracking.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#setup">Get Started</a>
+        <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Step-by-Step Maths &amp; LaTeX</h3>
+        <p>Formats stacked fractions, roots, exponents, and matrices cleanly while breaking down equations into clear steps.</p>
+      </div>
+      <div class="card">
+        <h3>Reader Passage Memory</h3>
+        <p>Save reading sections as you go, monitor word count and reading pace, and run instant local keyword checks first.</p>
+      </div>
+      <div class="card">
+        <h3>Educake &amp; Seneca Helper</h3>
+        <p>Detects multiple-choice options, short-answer fields, and fill-in blanks right from the docked side drawer.</p>
+      </div>
+      <div class="card">
+        <h3>Exact Question Copier</h3>
+        <p>Transcribes on-screen questions into clean plain text and LaTeX without altering wording or symbols.</p>
+      </div>
+      <div class="card">
+        <h3>Local Bookwork Tracker</h3>
+        <p>Stores bookwork codes and answers locally in your Microsoft Edge browser with search and one-click JSON export.</p>
+      </div>
+      <div class="card">
+        <h3>Bring Your Own API Key</h3>
+        <p>Connect directly to Google Gemini, Groq, OpenRouter, or Mistral using your own key—no middleman servers.</p>
+      </div>
+    </section>
+
+    <section id="setup" class="section">
+      <h2>Quick Setup in Microsoft Edge</h2>
+      <ol>
+        <li>Install <strong>Study Helper — Side Dashboard</strong> from Microsoft Edge Add-ons (or load unpacked via <code>edge://extensions/</code>).</li>
+        <li>Press <code>Alt+Shift+S</code> on any webpage or click the floating shield tab on the right edge to open the side dashboard.</li>
+        <li>Open <strong>Settings</strong>, choose your preferred AI provider (Google Gemini, Groq, OpenRouter, or Mistral), paste your API key, and click <strong>Save Settings</strong>.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Study Helper &middot; <a href="https://projects.chausima.com/solver/">projects.chausima.com/solver</a></span>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a> &middot;
+        <a href="mailto:shiv@chausima.com">shiv@chausima.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
